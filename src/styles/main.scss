@@ -21,6 +21,10 @@
     &--header {
       padding: 0;
     }
+
+    &--menu-open {
+      overflow: hidden;
+    }
   }
 
   &__menu {
